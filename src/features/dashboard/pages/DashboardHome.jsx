@@ -278,7 +278,7 @@ export default function DashboardHome() {
             <Stack direction={{ xs: 'column', sm: 'row' }} justifyContent="space-between" alignItems={{ xs: 'flex-start', sm: 'center' }} spacing={2}>
               <Box sx={{ width: '100%' }}>
                 <Typography
-                  variant="h4"
+                  variant="body1"
                   sx={{
                     fontWeight: 800,
                     color: isDark ? '#ffffff' : getPrimaryColor(900),

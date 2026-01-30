@@ -75,7 +75,7 @@ export default function HeroSection() {
       <Container maxWidth="lg">
         <Stack spacing={5} alignItems="center" textAlign="center" position="relative">
           {/* Badge */}
-          <Chip
+          {/* <Chip
             icon={<RocketLaunchIcon />}
             label="Enterprise Ready"
             size="small"
@@ -88,7 +88,7 @@ export default function HeroSection() {
                 color: '#ffffff',
               },
             }}
-          />
+          /> */}
 
           {/* Main Heading */}
           <Typography

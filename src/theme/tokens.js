@@ -58,7 +58,6 @@ export const colorTokens = {
   },
 };
 
-// Helper function to get theme-aware colors
 export const getThemeColors = (mode) => {
   const colors = colorTokens[mode];
   const brand = colorTokens.brand;
@@ -66,7 +65,6 @@ export const getThemeColors = (mode) => {
   return {
     ...colors,
     brand,
-    // Common color combinations
     getButtonColors: (variant = 'primary') => {
       const variants = {
         primary: {
@@ -90,6 +88,5 @@ export const getThemeColors = (mode) => {
   };
 };
 
-// Export individual helpers
 export const getPrimaryColor = (shade = 500) => colorTokens.brand.primary[shade];
 export const getGradient = (name = 'primary') => colorTokens.brand.gradient[name];

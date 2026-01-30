@@ -13,18 +13,20 @@ import CheckCircleIcon from '@mui/icons-material/CheckCircle';
 import ErrorIcon from '@mui/icons-material/Error';
 import { alpha, Box, Button, Card, CardActions, CardContent, Chip, IconButton, Stack, Typography } from "@mui/material";
 import { getPrimaryColor } from "../../../theme/tokens";
+import { useNavigate } from "react-router-dom";
 
 export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
   const { mode } = useThemeMode();
   const isDark = mode === 'dark';
   const [showPassword, setShowPassword] = useState(false);
+  const navigate = useNavigate();
 
   const databaseTypes = [
   { value: 'postgresql', label: 'PostgreSQL', icon: <PostgresIcon /> },
-  { value: 'mysql', label: 'MySQL', icon: <MySqlIcon /> },
-  { value: 'oracle', label: 'Oracle', icon: <OracleIcon /> },
-  { value: 'sqlserver', label: 'MS SQL Server', icon: <SqlServerIcon /> },
-  { value: 'sqlite', label: 'SQLite', icon: <SqliteIcon /> },
+  { value: 'mysql', label: 'MySQL', icon: <PostgresIcon /> },
+  { value: 'oracle', label: 'Oracle', icon: <PostgresIcon /> },
+  { value: 'sqlserver', label: 'MS SQL Server', icon: <PostgresIcon /> },
+  { value: 'sqlite', label: 'SQLite', icon: <PostgresIcon /> },
 ];
 
   const getTypeIcon = (type) => {
@@ -80,7 +82,7 @@ export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
               </Box>
               <Box>
                 <Typography
-                  variant="h6"
+                  variant="body1"
                   sx={{
                     fontWeight: 600,
                     color: isDark ? '#ffffff' : getPrimaryColor(900),
@@ -134,7 +136,7 @@ export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
                   variant="body2"
                   sx={{ color: isDark ? '#a0aec0' : '#64748b' }}
                 >
-                  Host:
+                  Database Host:
                 </Typography>
                 <Typography
                   variant="body2"
@@ -146,7 +148,7 @@ export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
                     textOverflow: 'ellipsis',
                   }}
                 >
-                  {source.host}
+                  ****
                 </Typography>
               </Box>
               <Box sx={{ display: 'flex', justifyContent: 'space-between' }}>
@@ -154,7 +156,7 @@ export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
                   variant="body2"
                   sx={{ color: isDark ? '#a0aec0' : '#64748b' }}
                 >
-                  Database:
+                  Database Name:
                 </Typography>
                 <Typography
                   variant="body2"
@@ -256,7 +258,7 @@ export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
                   color: isDark ? '#a0aec0' : '#64748b',
                 }}
               >
-                Last checked
+                Last Connection made
               </Typography>
             </Box>
           </Box>
@@ -267,7 +269,7 @@ export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
           <Button
             size="small"
             startIcon={<VisibilityIcon />}
-            onClick={() => onTest(source.id)}
+            onClick={() => navigate('/dashboard/data-sources/' + source.id)}
             sx={{
               flex: 1,
               borderRadius: '8px',
@@ -278,7 +280,7 @@ export default function DataSourceCard({ source, onEdit, onDelete, onTest }) {
               },
             }}
           >
-            Test
+            View Details
           </Button>
           <Button
             size="small"

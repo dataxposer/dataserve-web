@@ -21,7 +21,7 @@ export default function LoginPage() {
     {
       icon: <LockIcon />,
       title: 'Enterprise Security',
-      description: 'Bank-level encryption and secure access controls',
+      description: 'High-level encryption and secure access controls',
     },
     {
       icon: <SpeedIcon />,

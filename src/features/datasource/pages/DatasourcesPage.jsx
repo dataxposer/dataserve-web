@@ -189,7 +189,7 @@ export default function DataSourcesPage() {
           <Stack direction={{ xs: 'column', sm: 'row' }} justifyContent="space-between" alignItems={{ xs: 'flex-start', sm: 'center' }} spacing={2} sx={{ mb: 4 }}>
             <Box>
               <Typography
-                variant="h4"
+                variant="h6"
                 sx={{
                   fontWeight: 800,
                   color: isDark ? '#ffffff' : getPrimaryColor(900),
@@ -231,7 +231,7 @@ export default function DataSourcesPage() {
           {/* Stats */}
           <Grid container spacing={3} sx={{ mb: 4 }}>
             {stats.map((stat, index) => (
-              <Grid size={{xs: 6, sm: 3}}  key={index}>
+              <Grid size={{xs: 12, sm: 3}}  key={index}>
                 <Paper
                   sx={{
                     p: 3,
@@ -243,7 +243,7 @@ export default function DataSourcesPage() {
                   }}
                 >
                   <Typography
-                    variant="h3"
+                    variant="h6"
                     sx={{
                       fontWeight: 800,
                       color: stat.color,

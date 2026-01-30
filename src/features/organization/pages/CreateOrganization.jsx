@@ -139,7 +139,7 @@ export default function CreateOrganization() {
                     onChange={handleChange}
                     required
                     disabled={createOrgMutation.isPending}
-                    placeholder="e.g., Acme Inc."
+                    placeholder="e.g., Blisso...."
                     InputProps={{
                       startAdornment: (
                         <BusinessIcon sx={{ mr: 1, color: getPrimaryColor(500) }} />

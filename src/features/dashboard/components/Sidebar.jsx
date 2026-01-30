@@ -36,7 +36,7 @@ import { getPrimaryColor, getGradient } from '../../../theme/tokens';
 const drawerWidth = 280;
 
 const menuItems = [
-  { text: 'Dashboard', icon: <DashboardIcon />, path: '/dashboard' },
+  { text: 'Home', icon: <DashboardIcon />, path: '/dashboard' },
   { text: 'APIs', icon: <ApiIcon />, path: '/dashboard/apis' },
   { text: 'Data Sources', icon: <StorageIcon />, path: '/dashboard/data-sources' },
   { text: 'Team', icon: <PeopleIcon />, path: '/dashboard/team' },
@@ -138,7 +138,7 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
       </Box>
 
       {/* Organization Selector */}
-      <Box sx={{ p: 3 }}>
+      {/* <Box sx={{ p: 3 }}>
         {organization ? (
           <Box
             sx={{
@@ -156,7 +156,7 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
                 mb: 1,
               }}
             >
-              Current Organization
+              Organization
             </Typography>
             <Typography
               variant="body1"
@@ -222,7 +222,7 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
             </IconButton>
           </Box>
         )}
-      </Box>
+      </Box> */}
 
       {/* Navigation Menu */}
       <Box sx={{ flex: 1, px: 2 }}>

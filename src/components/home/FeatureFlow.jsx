@@ -87,7 +87,7 @@ function FeatureCard({ icon, title, description, highlight, hasArrowDown }) {
           >
             {description}
           </Typography>
-          {highlight && (
+          {/* {highlight && (
             <Box
               sx={{
                 position: 'absolute',
@@ -104,7 +104,7 @@ function FeatureCard({ icon, title, description, highlight, hasArrowDown }) {
                 AUTO
               </Typography>
             </Box>
-          )}
+          )} */}
         </Stack>
       </Paper>
       
