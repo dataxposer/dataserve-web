@@ -4,15 +4,15 @@ import { Box, CircularProgress } from '@mui/material';
 
 export default function AuthGuard({ children }) {
   const navigate = useNavigate();
-  const token = localStorage.getItem('auth_token');
+  const token = sessionStorage.getItem('auth_token');
 
   useEffect(() => {
     if (!token) {
-      //navigate('/');
+      navigate('/login', { replace: true });
     }
   }, [token, navigate]);
 
-  if (token) {
+  if (!token) {
     return (
       <Box
         sx={{

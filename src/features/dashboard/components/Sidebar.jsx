@@ -313,7 +313,7 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
           </Box>
 
           {/* Notifications */}
-          <Box
+          {/* <Box
             sx={{
               display: 'flex',
               alignItems: 'center',
@@ -355,7 +355,7 @@ export default function Sidebar({ mobileOpen, handleDrawerToggle }) {
             >
               <NotificationsIcon fontSize="small" />
             </IconButton>
-          </Box>
+          </Box> */}
 
           {/* User Profile */}
           <Box
